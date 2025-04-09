@@ -1,0 +1,21 @@
+name: Feature Request
+description: Suggest a new idea or enhancement
+title: "[Feature] <Title of feature>"
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem Statement
+      description: What problem are you solving?
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed Solution
+      description: What’s your suggested approach?
+
+  - type: textarea
+    id: impact
+    attributes:
+      label: Business / User Impact
