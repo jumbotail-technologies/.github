@@ -1,0 +1,53 @@
+name: Postmortem Report
+description: Template for writing an incident postmortem
+title: "[Postmortem] YYYY-MM-DD: <Short Title>"
+labels: [postmortem]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Summary
+        _Brief summary of the incident and impact._
+
+  - type: textarea
+    id: timeline
+    attributes:
+      label: Timeline
+      description: Chronological list of key events
+      value: |
+        - HH:MM — Event
+        - HH:MM — Mitigation
+    validations:
+      required: true
+
+  - type: textarea
+    id: root-cause
+    attributes:
+      label: Root Cause
+      description: What was the root cause?
+    validations:
+      required: true
+
+  - type: textarea
+    id: resolution
+    attributes:
+      label: Resolution
+      description: How was it resolved?
+    validations:
+      required: true
+
+  - type: textarea
+    id: action-items
+    attributes:
+      label: Action Items
+      description: Follow-ups and owners
+      value: |
+        - [ ] Action (Owner)
+    validations:
+      required: true
+
+  - type: textarea
+    id: lessons
+    attributes:
+      label: Lessons Learned
+      description: What can we improve?
