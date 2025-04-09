@@ -1,0 +1,35 @@
+name: Bug Report
+description: Report a system or app bug
+title: "[Bug] <Describe the issue>"
+labels: [bug]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the bug and any relevant screenshots.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      value: |
+        1.
+        2.
+        3.
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs Actual
+      value: |
+        - Expected:
+        - Actual:
+
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: "e.g., Android 13, staging"
