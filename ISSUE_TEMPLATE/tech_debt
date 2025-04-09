@@ -1,0 +1,22 @@
+name: Tech Debt
+description: Log and track technical debt
+title: "[TechDebt] <Component> - <Issue>"
+labels: [tech-debt]
+body:
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Where does the debt exist?
+
+  - type: textarea
+    id: impact
+    attributes:
+      label: Impact
+      description: Why does this matter? What’s the risk?
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: How can we fix or manage it?
