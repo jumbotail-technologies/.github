@@ -28,5 +28,6 @@ What did you test and how?
 ## Downstream Impact
 - Does this change throughput on any upstream API call?
 - Does this break or modify a contract consumed by another service?
+- New endpoint(s) added? Confirm auth coverage (annotation-based or inherited from a global filter) and clear any auto-applied `missing-auth` label.
 
 <!-- Emergency? Link the Datadog incident here: -->
