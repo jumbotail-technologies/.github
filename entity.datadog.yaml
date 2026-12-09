@@ -1,0 +1,43 @@
+apiVersion: v3
+kind: service
+metadata:
+  name: .github
+  displayName: .github
+  description: .github - a utility in the Jumbotail platform.
+  owner: customer-team
+  additionalOwners:
+    - name: devops-team
+      type: operator
+  tags:
+    - component-type:utility
+    - domain:platform
+    - framework:unknown
+    - internet-facing:false
+    - language:java
+    - lifecycle:production
+    - pii:false
+    - team:customer-team
+    - tier:tier-3
+  contacts:
+    - name: Customer Team
+      type: google-spaces
+      contact: https://chat.google.com/room/AAAAR1skzRs
+  links:
+    - name: GitHub Repository
+      type: repo
+      provider: github
+      url: https://github.com/jumbotail-technologies/.github
+    - name: 'GoAlert: Customer Team'
+      type: oncall
+      url: https://pager.jumbotail.com/services/11a1a317-4501-48dd-a0a4-dab91a9ece11
+spec:
+  lifecycle: production
+  tier: Tier 3
+datadog:
+  codeLocations:
+    - repositoryURL: https://github.com/jumbotail-technologies/.github
+      paths:
+        - '**'
+  logs:
+    - name: Errors
+      query: service:.github status:error
